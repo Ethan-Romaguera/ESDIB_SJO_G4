@@ -1,0 +1,119 @@
+/* El ancho de cada caja incluye el relleno y el borde. */
+*,
+::before,
+::after {
+    box-sizing: border-box;
+}
+
+/* Tipografía y ajustes generales de lectura. */
+html {
+    font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji';
+    line-height: 1.15;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+}
+
+/* Margen de la página. */
+body {
+    margin: 0;
+}
+
+/* Grosor de la negrita. */
+b,
+strong {
+    font-weight: bolder;
+}
+
+/* Tipografía para fragmentos de código. */
+code,
+kbd,
+samp,
+pre {
+    font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono',
+        Menlo, monospace;
+    font-size: 1em;
+}
+
+/* Texto pequeño. */
+small {
+    font-size: 80%;
+}
+
+/* Subíndices y superíndices sin aumentar la altura de la línea. */
+sub,
+sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+}
+
+sub {
+    bottom: -0.25em;
+}
+
+sup {
+    top: -0.5em;
+}
+
+/* Los bordes de la tabla toman el color del texto. */
+table {
+    border-color: currentcolor;
+}
+
+/* Tipografía y márgenes de los controles de formulario. */
+button,
+input,
+optgroup,
+select,
+textarea {
+    font-family: inherit;
+    font-size: 100%;
+    line-height: 1.15;
+    margin: 0;
+}
+
+/* Aspecto de los botones en Safari. */
+button,
+[type='button'],
+[type='reset'],
+[type='submit'] {
+    -webkit-appearance: button;
+}
+
+/* Relleno de la leyenda y alineación de la barra de progreso. */
+legend {
+    padding: 0;
+}
+
+progress {
+    vertical-align: baseline;
+}
+
+/* Altura de los controles numéricos en Safari. */
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+    height: auto;
+}
+
+/* Aspecto y contorno del campo de búsqueda. */
+[type='search'] {
+    -webkit-appearance: textfield;
+    outline-offset: -2px;
+}
+
+::-webkit-search-decoration {
+    -webkit-appearance: none;
+}
+
+/* Botón de selección de archivos. */
+::-webkit-file-upload-button {
+    -webkit-appearance: button;
+    font: inherit;
+}
+
+/* Conserva el marcador del elemento desplegable. */
+summary {
+    display: list-item;
+}

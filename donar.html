@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Campañas de recogida de alimentos y productos de higiene de RONA.">
+    <title>Donar · RONA</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="donar">
+
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <div class="contenedor">
+        <!-- Cabecera -->
+        <header class="cabecera">
+            <a class="marca" href="index.html">rona<span aria-hidden="true">✱</span></a>
+        </header>
+
+        <!-- Contenido Principal -->
+        <main id="contenido" tabindex="-1">
+            <h1>¿Qué puedes compartir?</h1>
+            <div id="filtros">
+                <span class="activo">Todo</span>
+                <span>Alimentos</span>
+                <span>Higiene</span>
+            </div>
+
+            <!-- Campaña de alimentos -->
+            <article class="tarjeta">
+                <div class="fila-producto">
+                    <span class="icono-producto">
+                        <img src="imagenes/producto.svg" alt="" width="28" height="34">
+                    </span>
+                    <div>
+                        <h2>Arroz</h2>
+                        <p class="texto-secundario">5kg pendientes</p>
+                        <a class="texto-secundario" href="arroz.html">Más información</a>
+                    </div>
+                </div>
+
+                <!-- Barra de progreso -->
+                <div class="progreso" aria-hidden="true">
+                    <span id="progreso-arroz"></span>
+                </div>
+                <p class="texto-secundario">60 % del objetivo recibido</p>
+                <a class="boton" href="arroz.html">Ver campaña →</a>
+            </article>
+
+            <!-- Campaña de higiene -->
+            <article class="tarjeta">
+                <div class="fila-producto">
+                    <span class="icono-producto">
+                        <img src="imagenes/producto.svg" alt="" width="28" height="34">
+                    </span>
+                    <div>
+                        <h2>Jabón de manos</h2>
+                        <p class="texto-secundario">25 unidades pendientes</p>
+                        <a class="texto-secundario" href="jabonmanos.html">Más información</a>
+
+                    </div>
+                </div>
+
+                <div class="progreso" aria-hidden="true">
+                    <span id="progreso-jabon"></span>
+                </div>
+                <p class="texto-secundario">35 % del objetivo recibido</p>
+                <a class="boton" href="arroz.html">Ver campaña →</a>
+            </article>
+        </main>
+    </div>
+</body>
+</html>

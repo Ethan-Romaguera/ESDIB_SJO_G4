@@ -1,0 +1,179 @@
+body{
+    box-sizing: border-box;
+}
+
+main{
+    width: 88%;
+    margin: 0 auto;
+}
+
+.alimento-contenido {
+    max-width: 26.25rem;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 1rem 0 1.5rem;
+    background: #f5f6fa;
+}
+
+body {
+    margin: 0;
+    background-color: #f5f6fa;
+    color: #0000ff;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.ficha-alimento h1, .ficha-alimento h2 {
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 0 0 .75rem;
+}
+
+.ficha-alimento h1 { font-size: 2.25rem; }
+.ficha-alimento h2 { font-size: 1.4rem; }
+.ficha-alimento p { margin: 0; }
+
+.ficha-alimento img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.ficha-alimento a { color: #0000ff; }
+
+.alimento-contenido {
+    width: 100%;
+    margin: 0 auto;
+    padding: 1.25rem;
+}
+
+.alimento-contenido section { margin-top: 1.75rem; }
+
+.alimento-volver {
+    display: inline-block;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* Hero */
+.alimento-hero {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.alimento-hero-texto { flex: 1 1 52%; min-width: 10rem; }
+.alimento-hero-imagen {
+    flex: 1 1 42%;
+    min-width: 0;
+}
+
+.alimento-hero-texto p {
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 1rem;
+}
+
+.ficha-alimento a.alimento-boton {
+    display: inline-block;
+    background-color: #0000ff;
+    color: #f5f6fa;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 2rem;
+    padding: .8rem 1rem;
+    text-align: center;
+}
+
+.ficha-alimento a.alimento-boton:hover,
+.ficha-alimento a.alimento-boton:focus {
+    background-color: #f7cf5f;
+    color: #0000ff;
+}
+
+/* Impacto de la aportación. */
+.alimento-impacto {
+    background-color: #e8e9fd;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.alimento-fila-impacto, .alimento-fila-beneficios, .alimento-fila-platos {
+    display: flex;
+    gap: .5rem;
+}
+
+.alimento-racion, .alimento-beneficio {
+    flex: 1 1 0;
+    min-width: 0;
+    text-align: center;
+}
+
+.alimento-racion { font-weight: 700; }
+.alimento-racion.separador { border-left: 1px solid #0000ff; }
+.alimento-cantidad { font-size: 1rem; }
+.alimento-numero {
+    display: block;
+    font-size: 2.25rem;
+    line-height: 1.1;
+}
+
+.alimento-racion img {
+    width: 85%;
+    max-width: 8rem;
+    margin: .75rem auto;
+}
+
+.alimento-impacto .alimento-nota {
+    border-top: 1px solid #0000ff;
+    margin-top: .75rem;
+    padding-top: .75rem;
+    font-size: .875rem;
+    font-style: italic;
+}
+
+/* Platos */
+.alimento-beneficio { font-size: .875rem; }
+.alimento-beneficio img {
+    width: 2.25rem;
+    margin: 0 auto .5rem;
+}
+
+.alimento-fila-platos img {
+    width: 30%;
+    flex: 1 1 0;
+    min-width: 0;
+    border-radius: .75rem;
+}
+
+/* Carrusel final*/
+.alimento-carrusel {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: .75rem;
+    overflow-x: auto;
+    padding: .25rem .25rem .75rem;
+}
+
+.ficha-alimento a.alimento-tarjeta {
+    flex: 0 0 42%;
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 700;
+    border: 1px solid #e8e9fd;
+    border-radius: .75rem;
+    background-color: #f5f6fa;
+    overflow: hidden;
+}
+
+.alimento-tarjeta img {
+    width: 100%;
+    background-color: #e8e9fd;
+}
+
+.alimento-tarjeta p { padding: .75rem .25rem; }
+.ficha-alimento a.alimento-tarjeta:hover,
+.ficha-alimento a.alimento-tarjeta:focus { background-color: #e8e9fd; }
