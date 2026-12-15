@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#2446EB">
+    <title>RONA · Lo esencial nos une</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js" defer></script>
+</head>
+<body class="cargando" data-page="comunidad">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <div class="app-shell">
+        <header class="topbar">
+            <a class="brand" href="index.html" aria-label="RONA, inicio">
+                <img src="/img/rona.svg" alt="RONA">
+            </a>
+        </header>
+        <main id="contenido" tabindex="-1">
+            <p class="kicker">Comunidad</p>
+
+        <h1>Juntos llega<br>más lejos.</h1>
+
+        <article class="hero">
+            <p class="kicker">Objetivo de ejemplo</p>
+
+            <h2>100 kits.<br>Un mismo barrio.</h2>
+
+            <div class="hero-art" aria-hidden="true">
+                <svg viewBox="0 0 300 90">
+                    <path d="M75 35h140l-12 50H88Z" fill="#FFCD45"/>
+                    <path d="m75 35 25-25h100l15 25M145 36v48" fill="none" stroke="#18254C" stroke-width="3"/>
+                    <rect x="108" y="0" width="24" height="45" rx="5" fill="white" transform="rotate(-12 120 20)"/>
+                    <path d="M170 5h21v41h-34V21Z" fill="#E8E9FF"/>
+                    <path d="m30 28 9 8 17-20M246 30l8-12 9 12 14 3-12 9 1 14-12-7-13 7 2-14-11-9Z" fill="none" stroke="white" stroke-width="3"/>
+                </svg>
+            </div>
+
+            <p data-reto="texto">Cada kit incluye productos de higiene solicitados por la entidad.</p>
+            <div class="progress progress-hero"><span data-reto="barra" style="width:0%"></span></div>
+
+            <a class="button" href="campana.html?id=higiene">Ver qué falta →</a>
+        </article>
+
+        <section class="section">
+            <h2>Tu tiempo también cuenta</h2>
+
+            <article class="card">
+                <span class="tag">Actividad ilustrativa</span>
+                <h3>Clasificación de productos</h3>
+                <p>Turno de 2 horas · Punto Centro.</p>
+
+                <details class="about-item">
+                    <summary>Cómo participar</summary>
+                    <p>Elige un turno en el punto que te quede más cerca. Esta demo muestra actividades de ejemplo y todavía no reserva plazas de voluntariado.</p>
+                </details>
+            </article>
+        </section>
+
+        <section class="section">
+            <h2>Noticias de la comunidad</h2>
+
+            <article class="card update">
+                <h3>Un objetivo compartido</h3>
+
+                <p>
+                    Las entidades pueden publicar recepciones y avances para mostrar lo que está llegando.
+                </p>
+
+                <details class="about-item">
+                    <summary>Entender el seguimiento</summary>
+                    <p>Una intención no es una entrega. La entidad confirma lo recibido y publica los resultados de la campaña.</p>
+                </details>
+            </article>
+        </section>
+
+        <p class="demo">
+            Prototipo académico · entidades y puntos de ejemplo. Datos guardados en MongoDB.
+        </p>
+        </main>
+        <nav class="dock" aria-label="Navegación principal">
+            <a href="index.html" data-nav="inicio" aria-label="Inicio">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-8 9 8v11h-6v-7H9v7H3Z"/></svg>
+                <span class="sr-only">Inicio</span>
+            </a>
+            <a href="logros.html" data-nav="logros" aria-label="Logros">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.4 7 .9-5.1 5 1.3 7L12 18l-6.2 3.3 1.3-7L2 9.3l7-.9Z"/></svg>
+                <span class="sr-only">Logros</span>
+            </a>
+            <a href="donar.html" class="donate-link" data-nav="donar" aria-label="Donar">
+                <span class="plus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></span>
+                <span class="sr-only">Donar</span>
+            </a>
+            <a href="mapa.html" data-nav="mapa" aria-label="Mapa">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 5 6-3 8 3 6-3v17l-6 3-8-3-6 3ZM8 2v17M16 5v17"/></svg>
+                <span class="sr-only">Mapa</span>
+            </a>
+            <a href="perfil.html" data-nav="perfil" aria-label="Perfil">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3Z"/></svg>
+                <span class="sr-only">Perfil</span>
+            </a>
+        </nav>
+    </div>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <dialog id="info-dialog">
+        <button class="close-dialog" aria-label="Cerrar">×</button>
+        <div id="dialog-content"></div>
+    </dialog>
+    <noscript>Activa JavaScript para utilizar este prototipo.</noscript>
+
+</body>
+</html>

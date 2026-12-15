@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 44" fill="none" stroke="#2446eb" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+  <!-- saco de arroz -->
+  <path d="M8 14h20l2 26H6l2-26Z"/>
+  <path d="M8 14c0-4 4-7 10-7s10 3 10 7"/>
+  <path d="M12 22h12M14 28h8M16 34h4"/>
+  <circle cx="18" cy="8" r="1.5" fill="#2446eb" stroke="none"/>
+</svg>

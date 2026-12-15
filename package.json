@@ -1,0 +1,27 @@
+{
+  "name": "esdib",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "seed": "node scripts/seed-rona.mjs",
+    "seed:reiniciar": "node scripts/seed-rona.mjs --reiniciar",
+    "empaquetar": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/empaquetar.ps1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@azure/storage-blob": "^12.32.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.5",
+    "express": "^5.2.1",
+    "helmet": "^8.3.0",
+    "mongodb": "^6.21.0",
+    "morgan": "^1.12.1",
+    "multer": "^2.4.0"
+  }
+}
