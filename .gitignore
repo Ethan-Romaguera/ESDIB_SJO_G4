@@ -1,0 +1,10 @@
+# Secretos (contraseñas de MongoDB, claves de Azure)
+.env
+.env.*
+/privado
+
+# Dependencias: se instalan con "npm install"
+node_modules/
+
+# Paquete de despliegue (lleva el .env dentro): se genera con "npm run empaquetar"
+/dist
