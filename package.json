@@ -9,7 +9,8 @@
     "start": "node server.js",
     "seed": "node scripts/seed-rona.mjs",
     "seed:reiniciar": "node scripts/seed-rona.mjs --reiniciar",
-    "empaquetar": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/empaquetar.ps1"
+    "empaquetar": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/empaquetar.ps1",
+    "usuario": "node scripts/crear-usuario.mjs"
   },
   "keywords": [],
   "author": "",
